@@ -1,2 +1,5 @@
 .idea/
 .DS_Store
+
+# local design scratch, never committed
+temp_claude_design_files/
