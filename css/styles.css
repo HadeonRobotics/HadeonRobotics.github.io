@@ -201,10 +201,26 @@ footer.site-footer {
 /* — news / jobs — */
 .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
 .news-card, .job-card { position: relative; padding: 24px; }
+.news-card { padding: 0; display: flex; flex-direction: column; background: color-mix(in srgb, var(--color-neutral-100) 60%, transparent); transition: border-color .2s; }
+.news-card:hover { border-color: color-mix(in srgb, var(--color-accent) 60%, transparent); }
+.news-media { display: block; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1px solid var(--color-divider); background: var(--color-surface); }
+.news-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease; }
+.news-card:hover .news-media img { transform: scale(1.03); }
+.news-card-body { padding: 20px 24px 24px; display: flex; flex-direction: column; flex: 1; }
 .news-card .news-date { font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 8px; }
+.news-category { font-weight: 600; color: var(--color-text); }
+.news-category::after { content: "·"; margin: 0 8px; color: var(--color-accent-700); }
 .news-card h3 { font-size: 22px; margin: 0 0 8px; }
+.news-card h3 a { color: inherit; text-decoration: none; }
 .news-card p { font-size: 16px; color: color-mix(in srgb, var(--color-text) 70%, transparent); margin: 0 0 16px; }
-.news-card .read-more { font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; }
+.news-card .read-more { font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; margin-top: auto; }
+.post-hero { margin: 0 0 40px; }
+.post-hero img { width: 100%; height: auto; display: block; border: 1px solid var(--color-divider); }
+.post-hero figcaption { margin-top: 10px; font-size: 15px; color: color-mix(in srgb, var(--color-text) 60%, transparent); }
+.post-citation { margin: 8px 0 28px; padding: 20px 24px; border-left: 3px solid var(--color-accent); background: color-mix(in srgb, var(--color-neutral-200) 50%, transparent); font-size: 16px; line-height: 1.6; }
+.post-citation .kicker { font-family: var(--font-heading); font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 6px; }
+.post-partner { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--color-divider); font-size: 15px; color: color-mix(in srgb, var(--color-text) 65%, transparent); }
+.post-partner img { height: 56px; width: auto; mix-blend-mode: multiply; }
 .post-body { font-size: 19px; line-height: 1.75; color: color-mix(in srgb, var(--color-text) 88%, transparent); }
 .post-body p { margin: 0 0 20px; }
 .post-body strong { color: var(--color-text); }
@@ -278,3 +294,8 @@ footer.site-footer {
   .divider-grid > div:last-child { padding-bottom: 0; }
   .divider-grid > div { --dot-x: 0 !important; }
 }
+.post-body ul { margin: 0 0 20px; padding-left: 22px; }
+.post-body li { margin-bottom: 8px; }
+.post-quote { margin: 28px 0; padding: 4px 0 4px 24px; border-left: 3px solid var(--color-accent); }
+.post-quote p { font-family: var(--font-heading); font-size: 24px; line-height: 1.35; color: var(--color-text); margin: 0 0 10px; }
+.post-quote cite { font-style: normal; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); }

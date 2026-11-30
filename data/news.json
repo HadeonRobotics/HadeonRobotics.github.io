@@ -1,38 +1,75 @@
 [
   {
-    "title": "Hadeon attends VivaTech 2026",
+    "title": "ICRA 2026 Paper Now on IEEE Xplore",
+    "date": "September 2026",
+    "category": "Research",
+    "summary": "The peer-reviewed paper behind BLAST's gradient speedups is now published in the official ICRA 2026 proceedings.",
+    "slug": "icra-2026-paper-published",
+    "image": "/news/images/icra-2026-paper-cover.jpg",
+    "imageAlt": "First page of the ICRA 2026 paper on IEEE Xplore"
+  },
+  {
+    "title": "Kinova Case Study Features BLAST",
+    "date": "September 2026",
+    "category": "Industry",
+    "summary": "Kinova's new case study follows BLAST from the Dynamium Lab bench to real Gen3 and Link 6 arms, and on to Hadeon.",
+    "slug": "kinova-case-study",
+    "image": "/news/images/kinova-case-study-dynamium-lab-test-cell.jpg",
+    "imageAlt": "Kinova robot arms in the Dynamium Lab test cell"
+  },
+  {
+    "title": "Hadeon Attends VivaTech 2026",
     "date": "June 2026",
+    "category": "Event",
     "summary": "Nikos represented Hadeon at VivaTech in Paris, one of Europe's largest technology and innovation events.",
-    "slug": "vivatech-2026"
+    "slug": "vivatech-2026",
+    "image": "/news/images/vivatech-2026-cover.png",
+    "imageAlt": "VivaTech 2026, Paris"
   },
   {
-    "title": "Core technology accepted to ICRA 2026",
+    "title": "Core Technology Accepted to ICRA 2026",
     "date": "June 2026",
+    "category": "Research",
     "summary": "Hadeon's trajectory-optimization research was accepted and presented at ICRA 2026, one of robotics' most prestigious academic venues.",
-    "slug": "icra-submission"
+    "slug": "icra-submission",
+    "image": "/news/images/icra-2026-nikos-poster.jpg",
+    "imageAlt": "Nikos Doiron with the BLAST poster at ICRA 2026 in Vienna",
+    "imagePosition": "center 30%"
   },
   {
-    "title": "Hadeon attends SaaS North 2025",
+    "title": "Hadeon Attends SaaS North 2025",
     "date": "October 2025",
+    "category": "Event",
     "summary": "Nikos represented Hadeon at SaaS North as part of the Startup Atlantic cohort, connecting with founders and investors across the Canadian tech ecosystem.",
-    "slug": "saas-north-2025"
+    "slug": "saas-north-2025",
+    "image": "/news/images/saas-north-2025-cover.png",
+    "imageAlt": "SaaS North 2025, Ottawa"
   },
   {
-    "title": "Hadeon secures $195,000 in Mitacs R&D funding",
+    "title": "Hadeon Secures $195,000 in Mitacs R&D Funding",
     "date": "January 2025",
-    "summary": "Mitacs Accelerate and Business Strategy Internship grants fund the buildout of Hadeon's core development team.",
-    "slug": "mitacs-funding"
+    "category": "Funding",
+    "summary": "Mitacs Accelerate and Business Strategy Internship grants support research internships that advance Hadeon's R&D.",
+    "slug": "mitacs-funding",
+    "image": "/news/images/mitacs-funding-cover.png",
+    "imageAlt": "Mitacs logo"
   },
   {
-    "title": "Hadeon forms R&D partnership with Dynamium Lab",
+    "title": "Hadeon Forms R&D Partnership with Dynamium Lab",
     "date": "September 2024",
+    "category": "Partnership",
     "summary": "The partnership gives Hadeon access to advanced test facilities and a pipeline of Atlantic Canadian robotics talent.",
-    "slug": "dynamium-lab-partnership"
+    "slug": "dynamium-lab-partnership",
+    "image": "/news/images/dynamium-lab-partnership-cover.png",
+    "imageAlt": "Dynamium Lab logo"
   },
   {
-    "title": "Hadeon Robotics is founded",
+    "title": "Hadeon Robotics Is Founded",
     "date": "August 2024",
+    "category": "Company",
     "summary": "Incorporated and selected for the Venn Innovation Garage, Hadeon begins building a no-code motion-planning engine.",
-    "slug": "hadeon-founded"
+    "slug": "hadeon-founded",
+    "image": "/news/images/hadeon-founded-cover.png",
+    "imageAlt": "Hadeon Robotics logo"
   }
 ]

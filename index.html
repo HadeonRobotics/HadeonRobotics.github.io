@@ -7,8 +7,16 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <title>Hadeon Robotics | The Motion Engine</title>
 
+    <meta name="description" content="A deterministic, no-code motion engine that plans collision-free, near-time-optimal trajectories for industrial robot arms, from a goal instead of a manual program.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Hadeon Robotics">
+    <meta property="og:title" content="Hadeon Robotics | The Motion Engine">
+    <meta property="og:description" content="A deterministic, no-code motion engine that plans collision-free, near-time-optimal trajectories for industrial robot arms, from a goal instead of a manual program.">
+    <meta property="og:url" content="https://hadeonrobotics.com/">
+    <meta property="og:image" content="https://hadeonrobotics.com/images/og-default.png">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/HadeonLogo.svg">
-    <link rel="apple-touch-icon" href="/images/HadeonLogo.svg">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -203,7 +211,7 @@
     <div class="container divider-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
       <div>
         <div style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:6px">Validated</div>
-        <div style="font-size:19px;line-height:1.4">Measured on real hardware, not simulation</div>
+        <div style="font-size:19px;line-height:1.4">Measured on real hardware, featured in a <a href="/news/kinova-case-study.html">Kinova case study</a></div>
       </div>
       <div>
         <div style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:6px">Research</div>
@@ -215,8 +223,21 @@
       </div>
       <div>
         <div style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:6px">Published</div>
-        <div style="font-size:19px;line-height:1.4">Peer-reviewed work behind the solver; grant-funded R&amp;D</div>
+        <div style="font-size:19px;line-height:1.4">Peer-reviewed at <a href="/news/icra-2026-paper-published.html">ICRA 2026</a>; grant-funded R&amp;D</div>
       </div>
+    </div>
+  </section>
+
+  <section style="border-bottom:1px solid var(--color-divider)">
+    <div class="container" style="padding-top:64px;padding-bottom:72px">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px">
+        <div>
+          <h6 style="color:var(--color-accent-700);margin:0 0 12px">News</h6>
+          <h2 style="font-size:40px;margin:0">Latest from Hadeon</h2>
+        </div>
+        <a href="/news.html" class="read-more" style="font-family:var(--font-heading);font-size:16px;letter-spacing:0.04em;text-transform:uppercase;text-decoration:none">All news →</a>
+      </div>
+      <div id="news-container" data-limit="3"></div>
     </div>
   </section>
 
@@ -239,6 +260,7 @@
 
 <div id="footer-mount"></div>
 <script src="/js/components.js"></script>
+<script src="/js/news.js"></script>
 <script src="/js/hero.js"></script>
 </body>
 </html>

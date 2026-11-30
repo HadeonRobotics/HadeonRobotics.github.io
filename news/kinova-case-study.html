@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#f2f2f3">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Kinova Case Study Features BLAST | Hadeon Robotics News</title>
+    <meta name="description" content="Kinova&#x27;s new case study follows BLAST from the Dynamium Lab bench to real Gen3 and Link 6 arms, and on to Hadeon.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Hadeon Robotics">
+    <meta property="og:title" content="Kinova Case Study Features BLAST">
+    <meta property="og:description" content="Kinova&#x27;s new case study follows BLAST from the Dynamium Lab bench to real Gen3 and Link 6 arms, and on to Hadeon.">
+    <meta property="og:url" content="https://hadeonrobotics.com/news/kinova-case-study.html">
+    <meta property="og:image" content="https://hadeonrobotics.com/news/images/kinova-case-study-dynamium-lab-test-cell.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="/images/HadeonLogo.svg">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="news">
+<div id="nav-mount"></div>
+
+<main>
+  <section style="border-bottom:1px solid var(--color-divider)">
+    <div class="container" style="padding:64px clamp(20px,4vw,32px) 40px;max-width:760px">
+      <div style="font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:12px">September 2026</div>
+      <h1 style="font-size:clamp(36px,4.6vw,52px);line-height:1.1;margin:0">Kinova Case Study Features BLAST</h1>
+    </div>
+  </section>
+  <section>
+    <div class="container" style="padding:48px clamp(20px,4vw,32px) 80px;max-width:760px">
+      <figure class="post-hero">
+        <img src="/news/images/kinova-case-study-dynamium-lab-test-cell.jpg" alt="Kinova robot arms in the Dynamium Lab test cell" width="1600" height="900">
+        <figcaption>Kinova arms in the Dynamium Lab test cell, where BLAST was validated.</figcaption>
+      </figure>
+      <article class="post-body">
+        <p>On September 28, 2026, Kinova published <strong>"Real-Time Motion Intelligence"</strong>, a case study on BLAST, the open-source motion planner developed at Dynamium Lab (Université de Moncton) that sits at the core of Hadeon's engine.</p>
+        <p>The case study follows how the team built a planner that handles every robot constraint (kinematics, dynamics, tool speed, static and dynamic collisions, plus custom problem-specific ones) on standard CPU hardware, then validated it on Kinova's <strong>Gen3</strong> and <strong>Link 6</strong> arms. Gen3's integrated torque sensors let the team monitor joint efforts live and confirm that high-efficiency trajectories stayed within the robot's real physical limits.</p>
+        <p>The headline results:</p>
+        <ul>
+          <li><strong>34.2% faster trajectories</strong> on Link 6 (14.43 s vs 21.93 s), reaching maximum tool speed within hardware limits.</li>
+          <li><strong>100% success rate</strong> in dynamic obstacle avoidance on Gen3, at 41.87 ms average compute time.</li>
+          <li><strong>Carried over to Link 6</strong> in the same demo, at 56.76 ms average compute time.</li>
+        </ul>
+        <p>Just as important for the people using it: operators specify target coordinates and BLAST handles the path, with no avoidance waypoints to program by hand.</p>
+        <blockquote class="post-quote">
+          <p>"On Kinova cobots, blast reduces this process to specifying target coordinates: the arm navigates fluidly around dynamic obstacles in real time with zero manual intervention."</p>
+          <cite>Nikos Doiron, main developer of BLAST</cite>
+        </blockquote>
+        <p>The case study also traces the path from research to industry: the same work produced the ICRA 2026 paper and led to the founding of Hadeon Robotics, which brings BLAST-powered trajectory optimization to industrial applications with Kinova arms as its benchmark platform.</p>
+        <blockquote class="post-quote">
+          <p>"The synergy between Canadian academic research, Mitacs funding, and Kinova hardware turned a mathematical breakthrough into a field-tested reality."</p>
+          <cite>André Gallant, Professor, Dynamium, Université de Moncton</cite>
+        </blockquote>
+        <p>The full case study, including the interview and complete results, is available from Kinova.</p>
+        <p><a class="btn btn-secondary" href="https://www.kinovarobotics.com/resource/real-time-motion-intelligence" target="_blank" rel="noopener" style="padding:10px 20px;font-size:16px;letter-spacing:0.04em;text-transform:uppercase;text-decoration:none">Download on Kinova's site</a></p>
+      </article>
+      <a href="/news.html" style="display:inline-flex;align-items:center;gap:8px;margin-top:40px;font-family:var(--font-heading);font-size:16px;letter-spacing:0.04em;text-transform:uppercase;text-decoration:none;color:var(--color-text)">← Back to news</a>
+    </div>
+  </section>
+</main>
+
+<div id="footer-mount"></div>
+<script src="/js/components.js"></script>
+</body>
+</html>

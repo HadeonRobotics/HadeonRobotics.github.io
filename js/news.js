@@ -4,7 +4,8 @@ async function loadNews() {
 
     try {
         const res = await fetch('/data/news.json');
-        const posts = await res.json();
+        const limit = parseInt(container.dataset.limit, 10);
+        const posts = (await res.json()).slice(0, limit > 0 ? limit : undefined);
 
         if (!posts.length) {
             showEmpty(container);
@@ -13,14 +14,24 @@ async function loadNews() {
 
         const grid = document.createElement('div');
         grid.className = 'news-grid';
-        grid.innerHTML = posts.map(post => `
+        grid.innerHTML = posts.map(post => {
+            const url = `/news/${post.slug}.html`;
+            const media = post.image ? `
+                <a class="news-media" href="${url}" tabindex="-1" aria-hidden="true">
+                    <img src="${post.image}" alt="${post.imageAlt || ''}" loading="lazy" decoding="async"${post.imagePosition ? ` style="object-position:${post.imagePosition}"` : ''}>
+                </a>` : '';
+            return `
             <article class="news-card blueprint">
-                <div class="news-date">${post.date}</div>
-                <h3>${post.title}</h3>
-                <p>${post.summary}</p>
-                <a href="/news/${post.slug}.html" class="read-more">Read more →</a>
+                ${media}
+                <div class="news-card-body">
+                    <div class="news-date">${post.category ? `<span class="news-category">${post.category}</span>` : ''}${post.date}</div>
+                    <h3><a href="${url}">${post.title}</a></h3>
+                    <p>${post.summary}</p>
+                    <a href="${url}" class="read-more">Read more →</a>
+                </div>
                 <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-            </article>`).join('');
+            </article>`;
+        }).join('');
         container.innerHTML = '';
         container.appendChild(grid);
     } catch {

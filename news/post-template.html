@@ -2,8 +2,11 @@
     HOW TO CREATE A NEW POST:
     1. Copy this file and rename it, e.g. news/my-announcement.html
     2. Replace [Post Title], [Year], and the article content below
-    3. Add an entry to the FRONT of /data/news.json (newest first):
-       { "title": "My Announcement", "date": "2026", "summary": "One-line summary.", "slug": "my-announcement" }
+    3. Put the post image in /news/images/ (16:9 works best for cards)
+    4. Add an entry to the FRONT of /data/news.json (newest first):
+       { "title": "My Announcement", "date": "Month 2026", "category": "Research", "summary": "One-line summary.", "slug": "my-announcement", "image": "/news/images/my-announcement.jpg", "imageAlt": "Describe the image" }
+    5. Add description / og: meta tags in <head> (copy from an existing post)
+    6. Add the post URL to /sitemap.xml
 -->
 <!DOCTYPE html>
 <html lang="en">
@@ -14,7 +17,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <title>[Post Title] | Hadeon Robotics News</title>
     <link rel="icon" type="image/svg+xml" href="/images/HadeonLogo.svg">
-    <link rel="apple-touch-icon" href="/images/HadeonLogo.svg">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="/css/styles.css">

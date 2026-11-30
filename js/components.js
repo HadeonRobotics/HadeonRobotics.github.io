@@ -47,7 +47,7 @@ const FOOTER_HTML = `
       </div>
     </div>
   </div>
-  <div class="container footer-bottom">&copy; 2026 Hadeon Robotics Inc. All rights reserved.</div>
+  <div class="container footer-bottom">&copy; ${new Date().getFullYear()} Hadeon Robotics Inc. All rights reserved.</div>
 </footer>`;
 
 function injectComponents() {

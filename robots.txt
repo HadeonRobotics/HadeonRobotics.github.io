@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /contactinfo/
+
+Sitemap: https://hadeonrobotics.com/sitemap.xml
